@@ -14,7 +14,7 @@ tauri-build = { version = "2.7.4", features = [] }
 
 [dependencies]
 keyring-core = "1.0.1"
-rusqlite = { version = "0.41.0", features = ["bundled"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 tauri = { version = "2.12.5", features = ["protocol-asset"] }
@@ -32,7 +32,7 @@ zbus-secret-service-keyring-store = { version = "1.0.1", features = ["rt-tokio-c
 apple-native-keyring-store = { version = "1.0.2", features = ["keychain"] }
 
 [target.'cfg(target_os = "android")'.dependencies]
-android-native-keyring-store = "1.0.0"
+android-native-keyring-store = "2.0.0"
 
 # Dependencies without debug info - it's most of a debug build's size on disk.
 [profile.dev.package."*"]
